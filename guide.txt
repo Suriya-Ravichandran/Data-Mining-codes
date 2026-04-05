@@ -1,5 +1,11 @@
+create virtual env-> python -m venv venv
+
+---------libs--------
+
 numpy -> pip install numpy
 matplotlib -> pip install matplotlib
 scipy -> pip install scipy
 pandas -> pip install pandas
 
+------How to run your code --------
+ run program -> python filename.py
