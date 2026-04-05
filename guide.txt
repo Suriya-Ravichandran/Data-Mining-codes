@@ -1,0 +1,5 @@
+numpy -> pip install numpy
+matplotlib -> pip install matplotlib
+scipy -> pip install scipy
+pandas -> pip install pandas
+
